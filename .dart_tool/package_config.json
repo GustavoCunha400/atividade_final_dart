@@ -1,0 +1,22 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "yaansi",
+      "rootUri": "file:///C:/Users/envol/AppData/Local/Pub/Cache/hosted/pub.dev/yaansi-1.2.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
+    },
+    {
+      "name": "atividade_final_dart",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.12.0",
+  "flutterRoot": "file:///C:/Users/envol/Downloads/flutter",
+  "flutterVersion": "3.44.0",
+  "pubCache": "file:///C:/Users/envol/AppData/Local/Pub/Cache"
+}

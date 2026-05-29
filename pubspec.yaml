@@ -1,0 +1,6 @@
+name: atividade_final_dart
+description: Relatório de clima para São Paulo e Santa Catarina.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  yaansi: ^1.2.0
